@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kelime Ustası Gizlilik Politikası</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #111827;
+      --text: #f9fafb;
+      --muted: #a7b0bf;
+      --green: #22c55e;
+      --purple: #7c3aed;
+      --gold: #facc15;
+      --border: rgba(255, 255, 255, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(124, 58, 237, 0.22), transparent 34%),
+        radial-gradient(circle at bottom left, rgba(250, 204, 21, 0.10), transparent 34%),
+        radial-gradient(circle at center, rgba(34, 197, 94, 0.06), transparent 42%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .page {
+      width: min(940px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 42px 0;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 26px;
+    }
+
+    .logo-wrap {
+      width: 138px;
+      height: 138px;
+      margin: 0 auto 18px;
+      border-radius: 34px;
+      display: grid;
+      place-items: center;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(250, 204, 21, 0.18);
+      box-shadow:
+        0 22px 58px rgba(124, 58, 237, 0.28),
+        0 14px 36px rgba(250, 204, 21, 0.10);
+      overflow: hidden;
+    }
+
+    .logo {
+      width: 128px;
+      height: 128px;
+      object-fit: contain;
+      display: block;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(30px, 5vw, 46px);
+      letter-spacing: -1.2px;
+    }
+
+    .subtitle {
+      margin-top: 10px;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .card {
+      background: rgba(17, 24, 39, 0.88);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      padding: clamp(20px, 4vw, 34px);
+      box-shadow: 0 22px 70px rgba(0, 0, 0, 0.30);
+      backdrop-filter: blur(10px);
+    }
+
+    h2 {
+      margin-top: 30px;
+      margin-bottom: 8px;
+      font-size: 21px;
+      color: var(--gold);
+    }
+
+    h2:first-child {
+      margin-top: 0;
+    }
+
+    p {
+      margin: 8px 0;
+      color: var(--text);
+    }
+
+    ul {
+      margin: 8px 0 8px 20px;
+      padding: 0;
+      color: var(--text);
+    }
+
+    a {
+      color: var(--gold);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .date {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 8px 14px;
+      border: 1px solid rgba(250, 204, 21, 0.22);
+      border-radius: 999px;
+      color: var(--gold);
+      background: rgba(250, 204, 21, 0.08);
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      margin-top: 24px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      .page {
+        padding: 26px 0;
+      }
+
+      .card {
+        border-radius: 22px;
+      }
+
+      .logo-wrap {
+        width: 118px;
+        height: 118px;
+        border-radius: 30px;
+      }
+
+      .logo {
+        width: 110px;
+        height: 110px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div class="logo-wrap">
+        <img class="logo" src="logo.png" alt="Kelime Ustası Logosu" />
+      </div>
+      <h1>Kelime Ustası</h1>
+      <div class="subtitle">Gizlilik Politikası</div>
+      <div class="date">Son güncelleme: 18 Mayıs 2026</div>
+    </section>
+
+    <section class="card">
+      <h2>1. Genel Bilgilendirme</h2>
+      <p>Bu gizlilik politikası, Kelime Ustası mobil uygulamasının kullanıcı verilerini nasıl işlediğini açıklamak amacıyla hazırlanmıştır. Uygulamayı kullanarak bu politikada belirtilen uygulamaları kabul etmiş olursunuz.</p>
+
+      <h2>2. Toplanan Veriler</h2>
+      <p>Kelime Ustası, kullanıcıdan doğrudan ad, soyad, e-posta, telefon numarası, konum veya hesap bilgisi talep etmez.</p>
+      <p>Uygulama içinde oyun istatistikleri, rekor puanlar, günlük bulmaca durumu ve tema tercihi gibi bazı bilgiler yalnızca cihaz üzerinde saklanabilir. Bu bilgiler kullanıcının oyun deneyimini geliştirmek için kullanılır ve tarafımızdan harici bir sunucuya gönderilmez.</p>
+
+      <h2>3. Reklamlar ve Üçüncü Taraf Hizmetler</h2>
+      <p>Kelime Ustası uygulamasında reklam göstermek için Google AdMob hizmeti kullanılmaktadır.</p>
+      <p>Google AdMob ve Google Mobile Ads SDK; reklamların gösterilmesi, reklam performansının ölçülmesi, kötüye kullanımın önlenmesi ve reklam deneyiminin iyileştirilmesi amacıyla cihaz veya diğer tanımlayıcılar gibi bazı verileri işleyebilir.</p>
+      <p>Google’ın veri işleme uygulamaları hakkında daha fazla bilgi için Google Gizlilik Politikası’nı inceleyebilirsiniz: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></p>
+
+      <h2>4. Yerel Olarak Saklanan Veriler</h2>
+      <p>Uygulama aşağıdaki bilgileri cihaz üzerinde saklayabilir:</p>
+      <ul>
+        <li>Oyun istatistikleri</li>
+        <li>Kazanma/kaybetme bilgileri</li>
+        <li>Rekor puanlar</li>
+        <li>Günlük bulmaca tamamlanma durumu</li>
+        <li>Tema tercihi</li>
+        <li>Uygulama içi ayarlar</li>
+      </ul>
+      <p>Bu bilgiler cihazda yerel olarak saklanır. Uygulama kaldırıldığında bu veriler de silinebilir.</p>
+
+      <h2>5. Veri Paylaşımı</h2>
+      <p>Kelime Ustası, kullanıcıdan doğrudan kişisel bilgi toplamaz ve kendi sunucularına kişisel veri göndermez.</p>
+      <p>Ancak reklam hizmeti sağlayıcısı olan Google AdMob, reklam gösterimi ve ölçümleme amacıyla bazı verileri işleyebilir. Bu süreç Google’ın kendi gizlilik politikalarına tabidir.</p>
+
+      <h2>6. Veri Güvenliği</h2>
+      <p>Uygulama içinde saklanan veriler cihaz üzerinde tutulur. Üçüncü taraf hizmetler tarafından işlenen veriler, ilgili hizmet sağlayıcının güvenlik ve gizlilik politikalarına göre korunur.</p>
+
+      <h2>7. Çocukların Gizliliği</h2>
+      <p>Kelime Ustası genel kullanıcı kitlesine yönelik bir kelime oyunudur. Uygulama, bilerek çocuklardan kişisel veri toplamaz. Bir çocuğa ait kişisel verinin toplandığını düşünüyorsanız bizimle iletişime geçebilirsiniz.</p>
+
+      <h2>8. Veri Silme Talebi</h2>
+      <p>Kullanıcılar, verilerinin silinmesiyle ilgili taleplerini aşağıdaki e-posta adresi üzerinden iletebilir:</p>
+      <p><a href="mailto:alpisoftstudio@gmail.com">alpisoftstudio@gmail.com</a></p>
+      <p>Uygulama içindeki yerel verileri silmek için kullanıcı cihaz ayarlarından uygulama verilerini temizleyebilir veya uygulamayı kaldırabilir.</p>
+
+      <h2>9. Değişiklikler</h2>
+      <p>Bu gizlilik politikası zaman zaman güncellenebilir. Güncellenmiş metin yayınlandığı tarihten itibaren geçerli olur.</p>
+
+      <h2>10. İletişim</h2>
+      <p>Gizlilik politikasıyla ilgili soru ve talepleriniz için bizimle iletişime geçebilirsiniz:</p>
+      <p><a href="mailto:alpisoftstudio@gmail.com">alpisoftstudio@gmail.com</a></p>
+    </section>
+
+    <div class="footer">© 2026 Alpisoft Studio - Kelime Ustası</div>
+  </main>
+</body>
+</html>
